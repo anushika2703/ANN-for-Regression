@@ -45,3 +45,11 @@ ReLU
     ↓
 Output Layer
 6 → 1 neuron
+
+⚙️ Tech Stack
+Python
+PyTorch
+Pandas
+NumPy
+Scikit-learn
+Matplotlib
